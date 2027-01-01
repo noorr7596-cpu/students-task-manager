@@ -1,0 +1,317 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg-main);
+  color: var(--text-primary);
+  min-width: 320px;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* =====================================
+   INDEPENDENT ACCENT COLORS
+===================================== */
+
+:root {
+  --accent-color: var(--primary);
+  --accent-light: var(--primary-light);
+  --accent-soft: var(--primary-soft);
+}
+
+[data-accent-palette="original"] {
+  --accent-color: #6D28D9;
+  --accent-light: #EDE1FF;
+  --accent-soft: #F6F0FF;
+}
+
+[data-accent-palette="blue"] {
+  --accent-color: #1D4ED8;
+  --accent-light: #DBEAFE;
+  --accent-soft: #EFF6FF;
+}
+
+[data-accent-palette="green"] {
+  --accent-color: #047857;
+  --accent-light: #D1FAE5;
+  --accent-soft: #ECFDF5;
+}
+
+[data-accent-palette="red"] {
+  --accent-color: #BE123C;
+  --accent-light: #FFE4E6;
+  --accent-soft: #FFF1F2;
+}
+
+[data-accent-palette="orange"] {
+  --accent-color: #C2410C;
+  --accent-light: #FFEDD5;
+  --accent-soft: #FFF7ED;
+}
+
+/* =====================================
+   GLOBAL ELEMENTS
+===================================== */
+
+::selection {
+  background: var(--accent-light);
+  color: var(--accent-color);
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-main);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--accent-light);
+  border-radius: 20px;
+}
+
+.card {
+  background: var(--bg-white);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  transition: var(--transition);
+}
+
+.card:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+/* Accent buttons */
+
+.primary-button {
+  background: var(--accent-color);
+  color: #FFFFFF;
+  padding: 12px 20px;
+  border-radius: var(--radius-md);
+  font-weight: 600;
+  transition: var(--transition);
+}
+
+.primary-button:hover {
+  background: color-mix(in srgb, var(--accent-color) 80%, black);
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+/* Common accent elements */
+
+.settings-section-title > svg,
+.study-session-icon svg {
+  color: var(--accent-color);
+}
+
+.setting-toggle input:checked + .toggle-slider {
+  background: var(--accent-color);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--accent-color);
+}
+
+/* Common progress and active indicators */
+
+.progress-fill,
+.progress-bar-fill,
+.task-progress-fill,
+.progress-indicator {
+  background: var(--accent-color);
+}
+
+.active-indicator,
+.active-tab,
+.selected-indicator {
+  color: var(--accent-color);
+}
+
+/* =====================================
+   DARK COMPONENTS LAYOUT
+   Light page + dark cards/components
+===================================== */
+
+[data-layout="dark"] .card,
+[data-layout="dark"] .settings-section,
+[data-layout="dark"] .task-item,
+[data-layout="dark"] .study-session-item,
+[data-layout="dark"] .theme-option,
+[data-layout="dark"] .stat-card,
+[data-layout="dark"] .dashboard-panel {
+  background: var(--bg-white);
+  color: #FFFFFF;
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+/* Dark component text */
+
+[data-layout="dark"] .card h1,
+[data-layout="dark"] .card h2,
+[data-layout="dark"] .card h3,
+[data-layout="dark"] .card h4,
+[data-layout="dark"] .card p,
+[data-layout="dark"] .card label,
+[data-layout="dark"] .settings-section h1,
+[data-layout="dark"] .settings-section h2,
+[data-layout="dark"] .settings-section h3,
+[data-layout="dark"] .settings-section h4,
+[data-layout="dark"] .settings-section p,
+[data-layout="dark"] .settings-section label,
+[data-layout="dark"] .task-item h4,
+[data-layout="dark"] .study-session-item h4,
+[data-layout="dark"] .stat-card h3,
+[data-layout="dark"] .dashboard-panel h3 {
+  color: #FFFFFF;
+}
+
+[data-layout="dark"] .card span,
+[data-layout="dark"] .settings-section span,
+[data-layout="dark"] .task-item-meta,
+[data-layout="dark"] .study-session-info span,
+[data-layout="dark"] .stat-card p {
+  color: #D1C9DE;
+}
+
+/* Dark component inputs */
+
+[data-layout="dark"] input:not([type="checkbox"]):not([type="color"]),
+[data-layout="dark"] textarea,
+[data-layout="dark"] select {
+  background: #FFFFFF;
+  color: #211B2D;
+  border-color: #D8D0E2;
+}
+
+[data-layout="dark"] input::placeholder,
+[data-layout="dark"] textarea::placeholder {
+  color: #777187;
+}
+
+/* Accent buttons */
+
+[data-layout="dark"] .primary-button {
+  background: var(--accent-color);
+  color: #FFFFFF;
+}
+
+[data-layout="dark"] .primary-button:hover {
+  background: color-mix(in srgb, var(--accent-color) 80%, black);
+}
+
+/* Theme option cards */
+
+[data-layout="dark"] .theme-option {
+  background: var(--bg-white);
+  color: #FFFFFF;
+}
+
+[data-layout="dark"] .theme-option strong,
+[data-layout="dark"] .theme-option span {
+  color: #FFFFFF;
+}
+
+[data-layout="dark"] .theme-option.active {
+  border-color: var(--accent-color);
+}
+
+/* Palette selection */
+
+[data-layout="dark"] .color-palette-option.active,
+[data-layout="dark"] .custom-color-option.active {
+  border-color: var(--accent-color);
+}
+
+/* Keep page headings readable on light page */
+
+[data-layout="dark"] .page-heading h1,
+[data-layout="dark"] .page-heading p {
+  color: #211B2D;
+}
+
+/* Sidebar */
+
+[data-layout="dark"] .sidebar {
+  background: var(--bg-sidebar);
+  color: #FFFFFF;
+}
+
+[data-layout="dark"] .sidebar * {
+  color: #FFFFFF;
+}
+
+[data-layout="dark"] .sidebar .sidebar-link.active {
+  color: var(--primary-dark);
+}
+
+[data-layout="dark"] .sidebar .sidebar-link.active svg {
+  color: var(--primary-dark);
+}
+
+/* Header */
+
+[data-layout="dark"] .app-header {
+  background: var(--bg-white);
+  color: #FFFFFF;
+  border-color: var(--border);
+}
+
+[data-layout="dark"] .app-header * {
+  color: #FFFFFF;
+}
+
+/* Button text contrast */
+
+[data-layout="dark"] button.primary-button,
+[data-layout="dark"] .primary-button svg {
+  color: #FFFFFF;
+}

@@ -1,0 +1,34 @@
+.not-found-page {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 25px;
+  color: var(--primary);
+}
+
+.not-found-page h1 {
+  font-size: 85px;
+  font-weight: 800;
+  margin-top: 10px;
+}
+
+.not-found-page h2 {
+  font-size: 23px;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.not-found-page p {
+  color: var(--text-secondary);
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.not-found-page a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}

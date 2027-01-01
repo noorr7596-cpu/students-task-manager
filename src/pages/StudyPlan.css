@@ -1,0 +1,261 @@
+.study-plan-page {
+  width: 100%;
+}
+
+.study-plan-page .page-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.study-plan-page .page-heading button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.study-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.study-overview-card {
+  padding: 22px;
+  color: var(--primary);
+}
+
+.study-overview-card h2 {
+  font-size: 26px;
+  color: var(--text-primary);
+  margin: 15px 0 6px;
+}
+
+.study-overview-card p {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.study-schedule {
+  padding: 24px;
+  min-height: 300px;
+}
+
+.study-schedule-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.study-schedule-header h3 {
+  font-size: 16px;
+}
+
+.study-schedule-header span {
+  font-size: 11px;
+  color: var(--primary);
+  background: var(--primary-soft);
+  padding: 7px 12px;
+  border-radius: 20px;
+}
+
+.study-empty {
+  min-height: 220px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--primary);
+  padding: 20px;
+}
+
+.study-empty h3 {
+  color: var(--text-primary);
+  font-size: 15px;
+  margin: 14px 0 8px;
+}
+
+.study-empty p {
+  color: var(--text-secondary);
+  font-size: 12px;
+  max-width: 320px;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .study-plan-page .page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .study-overview-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .study-overview-card {
+    padding: 17px;
+  }
+
+  .study-overview-card h2 {
+    font-size: 22px;
+    margin: 8px 0 5px;
+  }
+}
+
+/* Study Plan Form */
+.study-form-card {
+  padding: 24px;
+  margin-bottom: 22px;
+}
+
+.study-form-card h3 {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 22px;
+}
+
+.study-plan-form {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr auto;
+  align-items: end;
+  gap: 18px;
+}
+
+.study-plan-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  min-width: 0;
+}
+
+.study-plan-form input {
+  width: 100%;
+  height: 44px;
+  padding: 0 13px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  background: #fff;
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 13px;
+  outline: none;
+  transition: var(--transition);
+}
+
+.study-plan-form input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px var(--primary-light);
+}
+
+.study-plan-form .primary-button {
+  height: 44px;
+  min-height: 44px;
+  padding: 0 18px;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.study-session-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+}
+
+.study-session-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 16px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #fff;
+}
+
+.study-session-icon {
+  width: 42px;
+  height: 42px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  color: var(--primary);
+  background: var(--primary-soft);
+  border-radius: 11px;
+}
+
+.study-session-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.study-session-info h4 {
+  font-size: 14px;
+  color: var(--text-primary);
+  margin-bottom: 7px;
+}
+
+.study-session-info span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-secondary);
+  font-size: 12px;
+}
+
+.study-delete-button {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  color: var(--danger);
+  background: var(--danger-bg);
+  border-radius: 9px;
+  cursor: pointer;
+}
+
+.study-delete-button:hover {
+  background: #fbd5da;
+}
+
+@media (max-width: 900px) {
+  .study-plan-form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .study-plan-form .primary-button {
+    width: 100%;
+  }
+}
+
+@media (max-width: 520px) {
+  .study-form-card {
+    padding: 18px;
+  }
+
+  .study-plan-form {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .study-plan-form .primary-button {
+    width: 100%;
+  }
+
+  .study-session-item {
+    padding: 12px;
+  }
+}

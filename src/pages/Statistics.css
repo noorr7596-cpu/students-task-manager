@@ -1,0 +1,369 @@
+
+.statistics-page {
+  width: 100%;
+}
+
+/* STATISTICS CARDS */
+.statistics-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 22px;
+}
+
+.statistics-card {
+  padding: 22px;
+  min-width: 0;
+}
+
+.statistics-icon {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  margin-bottom: 16px;
+}
+
+.statistics-icon.green {
+  background: #e8f8ee;
+  color: #16a34a;
+}
+
+.statistics-icon.purple {
+  background: #f1eafe;
+  color: #7c3aed;
+}
+
+.statistics-icon.blue {
+  background: #eaf2ff;
+  color: #2563eb;
+}
+
+.statistics-icon.orange {
+  background: #fff3e6;
+  color: #ea580c;
+}
+
+.statistics-card h2 {
+  font-size: 26px;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.statistics-card p {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+/* CHART GRID */
+.statistics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.statistics-panel {
+  min-width: 0;
+  min-height: 300px;
+  padding: 24px;
+}
+
+.statistics-panel-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 28px;
+  color: var(--primary);
+}
+
+.statistics-panel-heading h3 {
+  font-size: 16px;
+  color: var(--text-primary);
+  margin-bottom: 7px;
+}
+
+.statistics-panel-heading p {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+/* EMPTY STATES */
+.statistics-empty {
+  min-height: 190px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: var(--primary);
+  padding: 15px;
+}
+
+.statistics-empty h4 {
+  color: var(--text-primary);
+  font-size: 14px;
+  margin: 12px 0 7px;
+}
+
+.statistics-empty p {
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.6;
+  max-width: 280px;
+}
+
+/* SUBJECT ACTIVITY BARS */
+.statistics-bar-list {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+}
+
+.statistics-bar-item {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.statistics-bar-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.statistics-bar-info strong {
+  color: var(--text-primary);
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.statistics-bar-info span {
+  color: var(--text-secondary);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.statistics-bar-track,
+.statistics-task-bar-track {
+  width: 100%;
+  height: 9px;
+  background: var(--bg-secondary);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.statistics-bar-fill {
+  height: 100%;
+  border-radius: inherit;
+  transition: width 0.4s ease;
+}
+
+.study-fill {
+  background: linear-gradient(90deg, #8b5cf6, #6d28d9);
+}
+
+/* TASK PERFORMANCE */
+.statistics-performance-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 17px;
+}
+
+.statistics-performance-summary > div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.statistics-performance-summary > div:first-child strong {
+  color: var(--primary);
+  font-size: 30px;
+}
+
+.statistics-performance-summary span {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.statistics-total-tasks {
+  text-align: right;
+}
+
+.statistics-total-tasks strong {
+  color: var(--text-primary);
+  font-size: 20px;
+}
+
+.statistics-progress-track {
+  height: 10px;
+  background: var(--bg-secondary);
+  border-radius: 20px;
+  overflow: hidden;
+  margin-bottom: 25px;
+}
+
+.statistics-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #8b5cf6, #6d28d9);
+  border-radius: inherit;
+  transition: width 0.4s ease;
+}
+
+.statistics-task-bars {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.statistics-task-row {
+  display: grid;
+  grid-template-columns: 85px minmax(0, 1fr) 25px;
+  align-items: center;
+  gap: 12px;
+}
+
+.statistics-task-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.statistics-task-dot {
+  width: 8px;
+  height: 8px;
+  min-width: 8px;
+  border-radius: 50%;
+}
+
+.statistics-task-bar-track {
+  height: 8px;
+}
+
+.statistics-task-bar-fill {
+  height: 100%;
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.statistics-task-row > strong {
+  font-size: 12px;
+  color: var(--text-primary);
+  text-align: right;
+}
+
+/* DEADLINE INSIGHT */
+.statistics-insight {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  margin-top: 18px;
+}
+
+.statistics-insight-icon {
+  width: 42px;
+  height: 42px;
+  min-width: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.statistics-insight h3 {
+  font-size: 14px;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.statistics-insight p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+.statistics-insight p strong {
+  color: var(--text-primary);
+}
+
+/* DARK THEME */
+.dark-theme .statistics-icon.green {
+  background: rgba(22, 163, 74, 0.15);
+}
+
+.dark-theme .statistics-icon.purple {
+  background: rgba(124, 58, 237, 0.15);
+}
+
+.dark-theme .statistics-icon.blue {
+  background: rgba(37, 99, 235, 0.15);
+}
+
+.dark-theme .statistics-icon.orange {
+  background: rgba(234, 88, 12, 0.15);
+}
+
+/* RESPONSIVE */
+@media (max-width: 1100px) {
+  .statistics-cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .statistics-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .statistics-cards {
+    gap: 10px;
+  }
+
+  .statistics-card {
+    padding: 15px;
+  }
+
+  .statistics-card h2 {
+    font-size: 21px;
+  }
+
+  .statistics-card p {
+    font-size: 10px;
+  }
+
+  .statistics-icon {
+    width: 36px;
+    height: 36px;
+    margin-bottom: 12px;
+  }
+
+  .statistics-panel {
+    padding: 18px;
+  }
+
+  .statistics-task-row {
+    grid-template-columns: 75px minmax(0, 1fr) 20px;
+    gap: 8px;
+  }
+
+  .statistics-insight {
+    align-items: flex-start;
+    padding: 16px;
+  }
+}
+
+@media (max-width: 380px) {
+  .statistics-cards {
+    grid-template-columns: 1fr;
+  }
+}

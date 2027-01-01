@@ -1,0 +1,264 @@
+
+:root {
+  /* DEFAULT GLOBAL THEME */
+  --primary: #6D28D9;
+  --primary-dark: #421078;
+  --primary-light: #EDE1FF;
+  --primary-soft: #F6F0FF;
+
+  --bg-main: #F8F6FC;
+  --bg-white: #FFFFFF;
+  --bg-sidebar: #32105B;
+
+  --text-primary: #191329;
+  --text-secondary: #777187;
+  --text-light: #FFFFFF;
+
+  --success: #16A34A;
+  --success-bg: #E5F8EB;
+  --warning: #E99A19;
+  --warning-bg: #FFF4DC;
+  --danger: #DC3545;
+  --danger-bg: #FDE8EB;
+
+  --border: #ECE8F2;
+  --shadow: 0 4px 20px rgba(52, 20, 91, 0.06);
+  --shadow-hover: 0 8px 25px rgba(52, 20, 91, 0.10);
+
+  --sidebar-width: 255px;
+  --header-height: 82px;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 26px;
+
+  --transition: all 0.25s ease;
+}
+
+/* =====================================
+   WEBSITE LAYOUT THEMES
+===================================== */
+
+[data-palette="original"] {
+  --primary: #6D28D9;
+  --primary-dark: #421078;
+  --primary-light: #EDE1FF;
+  --primary-soft: #F6F0FF;
+  --bg-sidebar: #32105B;
+}
+
+[data-palette="blue"] {
+  --primary: #1D4ED8;
+  --primary-dark: #153A9B;
+  --primary-light: #DBEAFE;
+  --primary-soft: #EFF6FF;
+  --bg-sidebar: #142D59;
+}
+
+[data-palette="green"] {
+  --primary: #047857;
+  --primary-dark: #064E3B;
+  --primary-light: #D1FAE5;
+  --primary-soft: #ECFDF5;
+  --bg-sidebar: #064E3B;
+}
+
+[data-palette="red"] {
+  --primary: #BE123C;
+  --primary-dark: #881337;
+  --primary-light: #FFE4E6;
+  --primary-soft: #FFF1F2;
+  --bg-sidebar: #6B1933;
+}
+
+[data-palette="orange"] {
+  --primary: #C2410C;
+  --primary-dark: #7C2D12;
+  --primary-light: #FFEDD5;
+  --primary-soft: #FFF7ED;
+  --bg-sidebar: #713F12;
+}
+
+/* =====================================
+   STANDARD DARK MODE
+===================================== */
+
+[data-theme="dark"] {
+  --bg-main: #12101A;
+  --bg-white: #1E1A29;
+  --text-primary: #F4F0FC;
+  --text-secondary: #B0A8BE;
+  --text-light: #FFFFFF;
+
+  --primary-light: color-mix(in srgb, var(--primary) 25%, #211B2D);
+  --primary-soft: color-mix(in srgb, var(--primary) 18%, #17131F);
+
+  --success: #4ADE80;
+  --success-bg: #153524;
+  --warning: #FBBF24;
+  --warning-bg: #3D2E12;
+  --danger: #FB7185;
+  --danger-bg: #3C1D28;
+
+  --border: #352E43;
+  --shadow: 0 4px 20px rgba(0, 0, 0, 0.20);
+  --shadow-hover: 0 8px 25px rgba(0, 0, 0, 0.30);
+}
+
+[data-theme="dark"][data-palette="original"] {
+  --bg-sidebar: #211333;
+}
+
+[data-theme="dark"][data-palette="blue"] {
+  --bg-sidebar: #10203B;
+}
+
+[data-theme="dark"][data-palette="green"] {
+  --bg-sidebar: #102B24;
+}
+
+[data-theme="dark"][data-palette="red"] {
+  --bg-sidebar: #351722;
+}
+
+[data-theme="dark"][data-palette="orange"] {
+  --bg-sidebar: #352315;
+}
+
+/* =====================================
+   SYSTEM DARK MODE
+===================================== */
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="system"] {
+    --bg-main: #12101A;
+    --bg-white: #1E1A29;
+    --text-primary: #F4F0FC;
+    --text-secondary: #B0A8BE;
+    --text-light: #FFFFFF;
+
+    --primary-light: color-mix(in srgb, var(--primary) 25%, #211B2D);
+    --primary-soft: color-mix(in srgb, var(--primary) 18%, #17131F);
+
+    --success: #4ADE80;
+    --success-bg: #153524;
+    --warning: #FBBF24;
+    --warning-bg: #3D2E12;
+    --danger: #FB7185;
+    --danger-bg: #3C1D28;
+
+    --border: #352E43;
+    --shadow: 0 4px 20px rgba(0, 0, 0, 0.20);
+    --shadow-hover: 0 8px 25px rgba(0, 0, 0, 0.30);
+  }
+
+  :root[data-theme="system"][data-palette="original"] {
+    --bg-sidebar: #211333;
+  }
+
+  :root[data-theme="system"][data-palette="blue"] {
+    --bg-sidebar: #10203B;
+  }
+
+  :root[data-theme="system"][data-palette="green"] {
+    --bg-sidebar: #102B24;
+  }
+
+  :root[data-theme="system"][data-palette="red"] {
+    --bg-sidebar: #351722;
+  }
+
+  :root[data-theme="system"][data-palette="orange"] {
+    --bg-sidebar: #352315;
+  }
+}
+
+/* =====================================
+   DARK COMPONENTS LAYOUT
+   Light background + dark components
+===================================== */
+
+[data-layout="dark"][data-theme="light"] {
+  --bg-main: #F5F3F8;
+  --bg-white: #211B2D;
+  --bg-sidebar: #211B2D;
+
+  --text-primary: #211B2D;
+  --text-secondary: #777187;
+  --text-light: #FFFFFF;
+
+  --border: #40364F;
+  --shadow: 0 4px 20px rgba(25, 15, 40, 0.12);
+  --shadow-hover: 0 8px 25px rgba(25, 15, 40, 0.20);
+}
+
+/* DARK COMPONENTS - LIGHT DISPLAY MODE PALETTES */
+
+[data-layout="dark"][data-theme="light"][data-palette="original"] {
+  --bg-white: #211333;
+  --bg-sidebar: #32105B;
+}
+
+[data-layout="dark"][data-theme="light"][data-palette="blue"] {
+  --bg-white: #142D59;
+  --bg-sidebar: #10264B;
+}
+
+[data-layout="dark"][data-theme="light"][data-palette="green"] {
+  --bg-white: #064E3B;
+  --bg-sidebar: #043C2E;
+}
+
+[data-layout="dark"][data-theme="light"][data-palette="red"] {
+  --bg-white: #6B1933;
+  --bg-sidebar: #501126;
+}
+
+[data-layout="dark"][data-theme="light"][data-palette="orange"] {
+  --bg-white: #713F12;
+  --bg-sidebar: #542D0B;
+}
+
+/* SYSTEM MODE - DARK COMPONENTS ONLY WHEN SYSTEM IS LIGHT */
+
+@media (prefers-color-scheme: light) {
+  :root[data-theme="system"][data-layout="dark"] {
+    --bg-main: #F5F3F8;
+    --bg-white: #211B2D;
+    --bg-sidebar: #211B2D;
+
+    --text-primary: #211B2D;
+    --text-secondary: #777187;
+    --text-light: #FFFFFF;
+
+    --border: #40364F;
+    --shadow: 0 4px 20px rgba(25, 15, 40, 0.12);
+    --shadow-hover: 0 8px 25px rgba(25, 15, 40, 0.20);
+  }
+
+  :root[data-theme="system"][data-layout="dark"][data-palette="original"] {
+    --bg-white: #211333;
+    --bg-sidebar: #32105B;
+  }
+
+  :root[data-theme="system"][data-layout="dark"][data-palette="blue"] {
+    --bg-white: #142D59;
+    --bg-sidebar: #10264B;
+  }
+
+  :root[data-theme="system"][data-layout="dark"][data-palette="green"] {
+    --bg-white: #064E3B;
+    --bg-sidebar: #043C2E;
+  }
+
+  :root[data-theme="system"][data-layout="dark"][data-palette="red"] {
+    --bg-white: #6B1933;
+    --bg-sidebar: #501126;
+  }
+
+  :root[data-theme="system"][data-layout="dark"][data-palette="orange"] {
+    --bg-white: #713F12;
+    --bg-sidebar: #542D0B;
+  }
+}
