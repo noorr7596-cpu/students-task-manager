@@ -1,3 +1,4 @@
+
 .task-modal-overlay {
   position: fixed;
   inset: 0;
@@ -114,7 +115,7 @@
     justify-content: center;
   }
 }
-```css
+
 /* File Upload Section */
 .file-upload-section {
   display: flex;
@@ -212,4 +213,3 @@
 .uploaded-file button:hover {
   background: #FBD5DA;
 }
-```
